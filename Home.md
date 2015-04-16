@@ -6,3 +6,6 @@ I initially began with Heroku as recommended. The Hello World application can be
 
 Activity UML Diagram:
 ![Imgur](http://i.imgur.com/SMK3DFC.png)
+
+User Diagram: 
+[Imgur](http://i.imgur.com/hL3CWOq.png)
