@@ -1,2 +1,2 @@
 Welcome to the CSUMBCapstones wiki!
-![My Unicorn](https://github.com/unicorn.png)
+![Imgur](http://i.imgur.com/SMK3DFC.png)
