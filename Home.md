@@ -1,5 +1,7 @@
 Welcome to the CSUMBCapstones wiki!
 
+2) ![Imgur](http://i.imgur.com/I1GII4u.png)
+
 9) Research on Cloud PaaS, IaaS and other platforms where your team is going to host your application and deploy your HelloWorld APP.
 
 I initially began with Heroku as recommended. The Hello World application can be found [here](https://peaceful-badlands-6518.herokuapp.com/). It was fairly simple to use and offers a good amount of plugins.
