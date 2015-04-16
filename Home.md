@@ -8,4 +8,4 @@ Activity UML Diagram:
 ![Imgur](http://i.imgur.com/SMK3DFC.png)
 
 User Diagram: 
-[Imgur](http://i.imgur.com/hL3CWOq.png)
+![Imgur](http://i.imgur.com/hL3CWOq.png)
