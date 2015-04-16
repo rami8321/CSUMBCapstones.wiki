@@ -15,3 +15,5 @@ Activity UML Diagram:
 
 User Diagram: 
 ![Imgur](http://i.imgur.com/hL3CWOq.png)
+
+10) For the database as a service, several databases were researched including clearDB, firebase and mongolDB. ClearDB and firebase are more user friendly than mongolDB, also, clearDB has heroic integration. 
