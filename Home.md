@@ -31,7 +31,7 @@ For continous integration we used TravisCI. We had some trouble setting it up at
 To access the full document [click here](https://docs.google.com/document/d/1dPnVla7v8CjkhN4GcO9s2GiMIqt3bOF9rAjKSevIWLo/edit?usp=sharing)
 
 ### 10) 
-   For the database as a service, several databases were researched including clearDB, firebase and mongolDB. ClearDB and firebase are more user friendly than mongolDB, also, clearDB has heroic integration. 
+   For the database as a service, several databases were researched including clearDB, firebase and mongolDB. ClearDB and firebase are more user friendly than mongolDB, also, clearDB has heroic integration. However, once we deployed to Heroku, they used postgres sql, so we ended up using that.
 
 ### 11) 
    Research on Cloud PaaS, IaaS and other platforms where your team is going to host your application and deploy your HelloWorld APP.
