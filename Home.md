@@ -23,7 +23,7 @@
 ![Imgur](http://i.imgur.com/m35dcoo.png)
 
 ### 9) Vision Document:
-    To access the full document [click here](https://docs.google.com/document/d/1dPnVla7v8CjkhN4GcO9s2GiMIqt3bOF9rAjKSevIWLo/edit?usp=sharing)
+To access the full document [click here](https://docs.google.com/document/d/1dPnVla7v8CjkhN4GcO9s2GiMIqt3bOF9rAjKSevIWLo/edit?usp=sharing)
 
 ### 10) 
    For the database as a service, several databases were researched including clearDB, firebase and mongolDB. ClearDB and firebase are more user friendly than mongolDB, also, clearDB has heroic integration. 
