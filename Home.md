@@ -12,6 +12,10 @@ User Diagram:
 
 ![Imgur](http://i.imgur.com/hL3CWOq.png)
 
+Class Digram:
+
+![Imgur](http://i.imgur.com/ccGMb0u.png?1)
+
 5) Balsamiq mockup
 ![Imgur](http://i.imgur.com/Atj5H4c.png)
 ![Imgur](http://i.imgur.com/m35dcoo.png)
